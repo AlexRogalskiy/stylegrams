@@ -70,7 +70,7 @@
         "@types/prettier": "2.2.3",
         "@typescript-eslint/eslint-plugin": "4.23.0",
         "@typescript-eslint/parser": "4.23.0",
-        "cz-conventional-changelog": "3.3.0",
+        "cz-conventional-changelog": "5.0.1",
         "conventional-changelog-cli": "2.1.1",
         "del-cli": "3.0.1",
         "editorconfig-checker": "3.3.0",
